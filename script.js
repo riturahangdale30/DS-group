@@ -7,7 +7,7 @@
 
 /* 1. COMMON HELPERS */
 
-const API_BASE = "http://127.0.0.1:8081";
+const API_BASE = "https://dsgroup-backend.onrender.com";
 const STUDENT_API = `${API_BASE}/api/students`;
 
 async function readResponse(response) {

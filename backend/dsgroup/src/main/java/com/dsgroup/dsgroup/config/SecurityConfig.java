@@ -100,8 +100,11 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-            List.of("http://127.0.0.1:5500")
-        );
+    List.of(
+        "https://ds-group-six.vercel.app",
+        "http://127.0.0.1:5500"
+    )
+);
 
         configuration.setAllowedMethods(
             List.of("GET", "POST", "PUT", "DELETE", "OPTIONS")
